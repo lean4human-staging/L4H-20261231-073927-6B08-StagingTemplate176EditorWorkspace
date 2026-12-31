@@ -9,5 +9,33 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human-staging/L4H-20261231-073927-6B08-StagingTemplate176EditorWorkspace",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "23798edfbb000495bce2eefe4c76cca9b75c79091b10f9c4c1bf3d8b4566f719",
+      "source": {
+        "revision": "b740ad27d067d11a71eba6cdd83158cc453a559d",
+        "path": "README.md",
+        "sha256": "44d2c1e3f9be02ccd576d148b3d6c2aae5bb19c0c0abb147afb86e10137fe03b",
+        "authors": [
+          "Lean4Human publishing guide contributors"
+        ],
+        "locator": "Publishing guide, Adding zero to a natural number",
+        "prior_credit": "The statement is the standard right identity for natural-number addition. This staging test makes no new proof or research claim."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every natural number n, n + 0 = n.",
+          "title": "Staging template 176 editor workspace verification sample",
+          "value": "The standard proposition lets us verify generated topic checkouts and the retained Lean editor workspace."
+        },
+        "zh": {
+          "statement": "任意自然数 n 都满足 n + 0 = n。",
+          "title": "预发布模板 176 证明编辑工作区验收样例",
+          "value": "用标准命题核对新题仓及保留 Lean 编辑工作区时的检查。"
+        }
+      }
+    }
+  }
 }
