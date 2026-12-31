@@ -1,3 +1,19 @@
+# Staging template 176 editor workspace verification sample
+
+## Original statement
+
+For every natural number n, n + 0 = n.
+
+## Source or original work
+
+Lean4Human publishing guide, Adding zero to a natural number. This is a synthetic staging acceptance fixture for template issue #176. Source example https://github.com/the-omega-institute/lean4human/blob/4ecfd69559e0d1404c82b526763fbf4297520651/web/src/PermissionGuide.tsx#L91-L113
+
+## Definitions and assumptions
+
+The variable n is a natural number, and + is natural-number addition.
+
+[Portal preparation and Lean input](lean/preparation/portal-publication/README.md)
+
 # Lean4Human Proof Workspace
 
 **English** · [简体中文](#简体中文)
