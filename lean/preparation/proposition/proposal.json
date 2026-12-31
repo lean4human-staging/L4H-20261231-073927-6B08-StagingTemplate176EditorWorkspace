@@ -1,0 +1,75 @@
+{
+  "clauses": [
+    {
+      "excerpt": "For every natural number n, n + 0 = n.",
+      "id": "right-identity",
+      "lean_fragment": "∀ n : Nat, n + 0 = n",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-b740ad27d067d11a71eba6cdd83158cc453a559d",
+  "reading": {
+    "en": {
+      "contribution": "The Lean proposition restates the publishing guide example.",
+      "credit": "The Lean4Human publishing guide records this standard right identity.",
+      "motivation": "Use the established right identity for a staging template check.",
+      "statement": "For every natural number n, n + 0 = n.",
+      "title": "Staging template 176 editor workspace verification sample"
+    },
+    "zh": {
+      "contribution": "Lean 命题重述发布指南的等式。",
+      "credit": "Lean4Human 发布指南记录了这个标准等式。",
+      "motivation": "用自然数加法右单位元的标准例子验收预发布模板。",
+      "statement": "任意自然数 n 都满足 n + 0 = n。",
+      "title": "预发布模板 176 证明编辑工作区验收样例"
+    }
+  },
+  "repository": "lean4human-staging/L4H-20261231-073927-6B08-StagingTemplate176EditorWorkspace",
+  "review_scope": {
+    "boundary_cases": "Zero is included as an input for n, with no positivity assumption.",
+    "correspondence": {
+      "conclusion": "The left operand is n and the right operand is zero; the resulting sum equals n.",
+      "correspondence": "The single Lean clause preserves the source quantifier, domain and equation.",
+      "definitions": "Nat is Lean’s natural-number type and the notation resolves to Nat addition.",
+      "hypotheses": "Membership in Nat is the complete assumption and is represented by the binder.",
+      "reviewer": "site-review-XFHaT6U0fxXnoumq__-7pgFFxGAmRRADLEF11YaBg_o",
+      "scope": "The target states exactly the natural-number right identity.",
+      "source_statement": "The guide universally quantifies the right zero law over natural numbers."
+    },
+    "dependencies": "Only natural-number addition, zero and equality occur in the expression.",
+    "domains": "The quantifier ranges over all ordinary natural numbers.",
+    "nonvacuity": "The natural numbers are inhabited by zero and have no added premises.",
+    "preparer": "site-publication-b740ad27d067d11a71eba6cdd83158cc453a559d",
+    "reviewer": "site-review-XFHaT6U0fxXnoumq__-7pgFFxGAmRRADLEF11YaBg_o",
+    "source_sha256": "44d2c1e3f9be02ccd576d148b3d6c2aae5bb19c0c0abb147afb86e10137fe03b",
+    "target_digest": "23798edfbb000495bce2eefe4c76cca9b75c79091b10f9c4c1bf3d8b4566f719"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Lean4Human publishing guide contributors"
+    ],
+    "locator": "Publishing guide, Adding zero to a natural number",
+    "path": "README.md",
+    "prior_credit": "The statement is the standard right identity for natural-number addition. This staging test makes no new proof or research claim.",
+    "revision": "b740ad27d067d11a71eba6cdd83158cc453a559d",
+    "sha256": "44d2c1e3f9be02ccd576d148b3d6c2aae5bb19c0c0abb147afb86e10137fe03b"
+  },
+  "source_digest": "44d2c1e3f9be02ccd576d148b3d6c2aae5bb19c0c0abb147afb86e10137fe03b",
+  "sources": {
+    "README.md": {
+      "sha256": "44d2c1e3f9be02ccd576d148b3d6c2aae5bb19c0c0abb147afb86e10137fe03b"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\ndef wishpool_target_prop : Prop := (\n∀ n : Nat, n + 0 = n\n)\n",
+    "state": "preparing",
+    "target_digest": "23798edfbb000495bce2eefe4c76cca9b75c79091b10f9c4c1bf3d8b4566f719"
+  },
+  "target_id": "proposition"
+}

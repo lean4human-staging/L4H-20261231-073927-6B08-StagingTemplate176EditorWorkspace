@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "23798edfbb000495bce2eefe4c76cca9b75c79091b10f9c4c1bf3d8b4566f719",
-      "source": {
-        "revision": "b740ad27d067d11a71eba6cdd83158cc453a559d",
-        "path": "README.md",
-        "sha256": "44d2c1e3f9be02ccd576d148b3d6c2aae5bb19c0c0abb147afb86e10137fe03b",
-        "authors": [
-          "Lean4Human publishing guide contributors"
-        ],
-        "locator": "Publishing guide, Adding zero to a natural number",
-        "prior_credit": "The statement is the standard right identity for natural-number addition. This staging test makes no new proof or research claim."
-      },
       "reading": {
         "en": {
           "statement": "For every natural number n, n + 0 = n.",
@@ -35,7 +23,43 @@
           "title": "预发布模板 176 证明编辑工作区验收样例",
           "value": "用标准命题核对新题仓及保留 Lean 编辑工作区时的检查。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Zero is included as an input for n, with no positivity assumption.",
+        "correspondence": {
+          "conclusion": "The left operand is n and the right operand is zero; the resulting sum equals n.",
+          "correspondence": "The single Lean clause preserves the source quantifier, domain and equation.",
+          "definitions": "Nat is Lean’s natural-number type and the notation resolves to Nat addition.",
+          "hypotheses": "Membership in Nat is the complete assumption and is represented by the binder.",
+          "reviewer": "site-review-XFHaT6U0fxXnoumq__-7pgFFxGAmRRADLEF11YaBg_o",
+          "scope": "The target states exactly the natural-number right identity.",
+          "source_statement": "The guide universally quantifies the right zero law over natural numbers."
+        },
+        "dependencies": "Only natural-number addition, zero and equality occur in the expression.",
+        "domains": "The quantifier ranges over all ordinary natural numbers.",
+        "evidence": {
+          "audit_sha256": "61203465c546f711584d5d681d82e61b513b9c64d51127f99fb89aa00738263e",
+          "owner_pull_request": 1,
+          "proposal_sha256": "c33bd2002300a05d72b00fb2265c4cccb8d46c34b689e22a39a9552647959ed5"
+        },
+        "nonvacuity": "The natural numbers are inhabited by zero and have no added premises.",
+        "preparer": "site-publication-b740ad27d067d11a71eba6cdd83158cc453a559d",
+        "reviewer": "site-review-XFHaT6U0fxXnoumq__-7pgFFxGAmRRADLEF11YaBg_o",
+        "source_sha256": "44d2c1e3f9be02ccd576d148b3d6c2aae5bb19c0c0abb147afb86e10137fe03b",
+        "target_digest": "23798edfbb000495bce2eefe4c76cca9b75c79091b10f9c4c1bf3d8b4566f719"
+      },
+      "source": {
+        "authors": [
+          "Lean4Human publishing guide contributors"
+        ],
+        "locator": "Publishing guide, Adding zero to a natural number",
+        "path": "README.md",
+        "prior_credit": "The statement is the standard right identity for natural-number addition. This staging test makes no new proof or research claim.",
+        "revision": "b740ad27d067d11a71eba6cdd83158cc453a559d",
+        "sha256": "44d2c1e3f9be02ccd576d148b3d6c2aae5bb19c0c0abb147afb86e10137fe03b"
+      },
+      "state": "ready",
+      "target_digest": "23798edfbb000495bce2eefe4c76cca9b75c79091b10f9c4c1bf3d8b4566f719"
     }
   }
 }
